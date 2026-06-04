@@ -21,7 +21,15 @@ A simple frontend project built with **HTML**, **CSS**, and **JavaScript** to cr
 
 ## Preview
 
-Add screenshots or a live demo link here.
+![screenshot](screenshot/header.png)
+![screenshot](screenshot/ef2.png)
+![screenshot](screenshot/ef3.png)
+![screenshot](screenshot/ef4.png)
+![screenshot](screenshot/ef5.png)
+![screenshot](screenshot/ef6.png)
+![screenshot](screenshot/ef7.png)
+![screenshot](screenshot/ef8.png)
+![screenshot](screenshot/ef9.png)
 
 ## Project Structure
 
